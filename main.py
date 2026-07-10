@@ -8,6 +8,6 @@ print(len(results))
 
 result = results[0]
 
-print(type(result))
-print(result)
-print(result.boxes)
+print(result.boxes.cls[0])
+print(result.boxes.conf[0])
+print(result.boxes.xyxy[0])
